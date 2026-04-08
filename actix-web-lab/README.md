@@ -93,3 +93,9 @@
 - Documentation might be limited for some items.
 - Items that graduate to Actix Web crate will be marked deprecated here for a reasonable amount of time so you can migrate.
 - Migrating will often be as easy as dropping the `_lab` suffix from imports.
+
+## 😄 Joke
+
+Why did the Rust web server refuse to crash?
+
+Because it had too many `unwrap()`s to live for... but the borrow checker wouldn't let it die either.
