@@ -2,6 +2,8 @@
 
 > Experimental extractors, middleware, and other extras for possible inclusion in Actix Web.
 
+> Why did the middleware cross the road? To get to the other side effect.
+
 [![crates.io](https://img.shields.io/crates/v/actix-web-lab?label=latest)](https://crates.io/crates/actix-web-lab)
 [![Documentation](https://docs.rs/actix-web-lab/badge.svg)](https://docs.rs/actix-web-lab/0.19.1)
 ![MIT or Apache 2.0 licensed](https://img.shields.io/crates/l/actix-web-lab.svg)
